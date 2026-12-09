@@ -14,8 +14,8 @@ Proyek dikelola dengan modul standar Odoo 19 Community Edition: Project, Task, M
 
 | Peran | Nama | NIM |
 |---|---|---|
-| Ketua / Project Manager & System Analyst | Ahmad Nabigh Kamaluddin | [ISI NIM] |
-| Anggota / Developer & QA Tester | Ahmad Zanuar Dito Ananda | [ISI NIM] |
+| Ketua / Project Manager & System Analyst | Ahmad Nabigh Kamaluddin | 250605110010 |
+| Anggota / Developer & QA Tester | Ahmad Zanuar Dito Ananda | 220605110081 |
 
 ## Lingkup Proyek
 
@@ -33,9 +33,4 @@ Detail lengkap WBS, CPM, RACI, cost baseline, risk register, dan pengujian terse
 - **Audit Jadwal pada Odoo:** Gantt Chart menjadwalkan proyek pada 5–13 Oktober 2026. Pemeriksaan terhadap predecessor menemukan tiga ketidakselarasan: halaman dokter dan halaman jadwal dokter dijadwalkan sebelum database dokter, dan halaman pendaftaran pasien dijadwalkan sebelum database pasien. Pengujian sistem juga dimulai pada hari yang sama dengan database dokter.
 - **Kapasitas Tim:** total usaha sembilan task adalah 11 orang-hari, sehingga tim dua orang memerlukan setidaknya 6 hari kerja. Durasi 5 hari kerja pada CPM adalah batas bawah teoretis karena CPM mengasumsikan sumber daya tidak terbatas.
 - **Status Task saat Pencatatan:** satu Done (analisis kebutuhan), satu In Progress (halaman pendaftaran pasien), satu Testing (pengujian sistem), dan enam To Do.
-- **Risk Register:** lima risiko (R1–R5), dengan R1 (tanggal task tidak selaras dengan dependency) dan R2 (beban melebihi kapasitas dua anggota) berprobabilitas Tinggi.
-- **Pengujian Black-Box:** target 6 fitur Lulus (100%). Hasil: [ISI: jumlah fitur PASS dan FAIL dari pengujian 12–13 Oktober 2026].
-- **Kemudahan Penggunaan (SUS, N = 2):** target skor rata-rata ≥ 68. Hasil: [ISI: skor tiap responden dan rata-ratanya].
-- **Kinerja Jadwal & Biaya (EVM):** [ISI: SPI dan CPI dari LKM Capstone].
-
-> Bagian bertanda `[ISI: ...]` diisi setelah datanya tersedia dari pengujian dan timesheet Odoo.
+- **Risk Register:** lima risiko (R1–R5), dengan R1 (tanggal task tidak selaras dengan dependency) dan R2 (beban melebihi kapasitas dua anggota) berprobabilitas 
